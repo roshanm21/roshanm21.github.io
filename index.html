@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Personal creative portfolio for Roshan Mishra." />
+    <title>Roshan Mishra | App Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body id="top">
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Roshan Mishra, home">ROSHx<span>.</span></a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">
+        <span>Menu</span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a class="nav-button nav-work" href="#work">Work</a>
+        <a class="nav-button nav-about" href="#about">About</a>
+        <button class="nav-button nav-contact contact-button" type="button" data-open-contact>Contact</button>
+      </nav>
+    </header> 
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <p class="eyebrow">Systems & Application Developer | Embedded & IoT Developer </p>
+        <h1 id="hero-title">Roshan Mishra</h1>
+        <div class="hero-footer">
+          <p>I build apps, games, and IoT systems to solve everyday problems.</p>
+          <a class="circle-link" href="#work" aria-label="View selected work">
+            <span>View work</span>
+            <b aria-hidden="true">↓</b>
+          </a>
+        </div>
+      </section>
+
+      <section class="work" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <p class="eyebrow">Selected work</p>
+          <h2 id="work-title">2025—26</h2>
+        </div>
+
+        <div class="project-grid">
+          <!-- PROJECT TYPE: website. Add th -->
+          <article class="project project-featured" tabindex="0" role="button" data-project-type="repo" data-project-url="https://github.com/roshanm21/Tokri">
+            <div class="project-art" aria-hidden="true" style="background-image: url(./img/Tokri.png);" >
+              <!-- <span class="shape shape-one"></span>
+              <span class="shape shape-two"></span> -->
+            </div>
+            <div class="project-meta">
+              <h3>Tokri App</h3>
+              <p>A simple shopping list and expense tracker built with Flutter.</p>
+              <span>01</span>
+            </div>
+          </article>
+
+          <!-- PROJECT TYPE: repo. -->
+          <article class="project" tabindex="0" role="button" data-project-type="website" data-project-url="https://roshx.me/SuperBoard/">
+            <div class="project-art" aria-hidden="true" style="background-image: url(./img/whiteboard.png);">
+              <!-- <div class="type-stack">M<br />O<br />D</div> -->
+            </div>
+            <div class="project-meta">
+              <h3>Super Board</h3>
+              <p>Brand identity</p>
+              <span>02</span>
+            </div>
+          </article>
+
+          <!-- PROJECT TYPE: website. -->
+          <article class="project" tabindex="0" role="button" data-project-type="website" data-project-url="#">
+            <div class="project-art" aria-hidden="true" style="background-image: url(./img/lectureSync.png);">
+              <!-- <div class="orbit"></div> -->
+            </div>
+            <div class="project-meta">
+              <h3>Lecture Sync</h3>
+              <p>Live lecture transcription for a whole class, running on-device by default on ordinary Android phones.
+                &NewLine;
+                In Future the smart boards will be installed with the software.
+              </p>
+              <span>03</span>
+            </div>
+          </article>
+
+          <!-- PROJECT TYPE: repo. -->
+          <article class="project" tabindex="0" role="button" data-project-type="repo" data-project-url="#">
+            <div class="project-art" aria-hidden="true" style="background-image: url(./img/cs.png);">
+              <!-- <div class="grid-mark"></div> -->
+            </div>
+            <div class="project-meta">
+              <h3>Comming Soon</h3>
+              <p>-</p>
+              <span>04</span>
+            </div>
+          </article>
+
+          <!-- PROJECT TYPE: website. -->
+          <article class="project" tabindex="0" role="button" data-project-type="website" data-project-url="#">
+            <div class="project-art" aria-hidden="true" style="background-image: url(./img/cs.png);">
+              <!-- <div class="signal-mark"></div> -->
+            </div>
+            <div class="project-meta">
+              <h3>Comming Soon</h3>
+              <p>-</p>
+              <span>05</span>
+            </div>
+          </article>
+        </div>
+
+        <a class="github-link" href="https://github.com/roshanm21" data-github-link>
+          <span>See more work on GitHub</span>
+          <b aria-hidden="true">↗</b>
+        </a>
+      </section>
+
+      <section class="about" id="about">
+        <p class="eyebrow">About</p>
+        <p class="about-copy">I build apps to solve everyday problems I face,
+             while learning and creating across Flutter, C++ game dev, and IoT hardware.</p>
+        <p class="extendabout"> I like understanding how things work from the inside out—turning daily friction into simple, useful software.
+             Right now, I'm focused on building my future in app development, game development, and IoT,
+              learning hands-on by building projects, breaking things, and improving each version.</p>
+        <a class="text-link" href="mailto:human@roshx.me">Start a conversation <span>↗</span></a>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Roshan Mishra</p>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+
+    <dialog class="contact-dialog" aria-labelledby="contact-title">
+      <div class="contact-dialog-header">
+        <p class="eyebrow">Get in touch</p>
+        <button class="contact-close" type="button" aria-label="Close contact panel">×</button>
+      </div>
+      <h2 id="contact-title">Let’s talk.</h2>
+      <div class="contact-links">
+        <a href="mailto:human@roshx.me"><span>Email</span><b>human@roshx.me ↗</b></a>
+        <a href="https://www.instagram.com/roshx.me" target="_blank" rel="noreferrer"><span>Instagram</span><b>Instagram ↗</b></a>
+        <a href="https://discord.com/users/1519941964852760607" target="_blank" rel="noreferrer"><span>Discord</span><b>Discord ↗</b></a>
+      </div>
+    </dialog>
+
+    <dialog class="project-dialog" aria-labelledby="project-dialog-title">
+      <div class="contact-dialog-header">
+        <p class="eyebrow project-dialog-type">Project</p>
+        <button class="project-dialog-close" type="button" aria-label="Close project panel">×</button>
+      </div>
+      <h2 id="project-dialog-title">View project</h2>
+      <a class="project-dialog-link" href="#" target="_blank" rel="noreferrer">
+        <span>Open project</span>
+        <b aria-hidden="true">↗</b>
+      </a>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
