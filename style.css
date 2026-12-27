@@ -275,6 +275,40 @@ footer a:hover::after {
   background-position: center;
   border-radius: 30px;
 }
+.project-art {
+  position: relative;
+  overflow: hidden;
+  background-color: #18181b;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.4;
+  transition: opacity 0.35s ease;
+}
+
+.project-art.is-loaded {
+  opacity: 1;
+}
+
+.project-art.is-loading::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.08),
+    transparent
+  );
+  transform: translateX(-100%);
+  animation: shimmer 1.2s infinite;
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
 
 .project-featured .project-art {
   height: 620px;

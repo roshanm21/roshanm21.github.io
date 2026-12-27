@@ -104,3 +104,40 @@ mainNav.addEventListener("click", (event) => {
   menuButton.querySelector("span").textContent = "Menu";
   document.body.classList.remove("menu-open");
 });
+const artBoxes = document.querySelectorAll(".project-art[data-bg]");
+
+const loadArtImage = (el) => {
+  const url = el.getAttribute("data-bg");
+  if (!url || el.dataset.bgStarted) return;
+  el.dataset.bgStarted = "true";
+
+  const img = new Image();
+  img.src = url;
+
+  const done = () => {
+    el.style.backgroundImage = `url("${url}")`;
+    el.classList.remove("is-loading");
+    el.classList.add("is-loaded");
+  };
+
+  img.addEventListener("load", done, { once: true });
+  img.addEventListener("error", done, { once: true });
+};
+
+if ("IntersectionObserver" in window) {
+  const artObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          loadArtImage(entry.target);
+          artObserver.unobserve(entry.target);
+        }
+      });
+    },
+    { rootMargin: "200px 0px" }
+  );
+
+  artBoxes.forEach((el) => artObserver.observe(el));
+} else {
+  artBoxes.forEach(loadArtImage);
+}
