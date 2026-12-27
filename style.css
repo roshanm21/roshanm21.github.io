@@ -273,6 +273,7 @@ footer a:hover::after {
   aspect-ratio: 1/1;
   background-size: cover;
   background-position: center;
+  border-radius: 30px;
 }
 
 .project-featured .project-art {
