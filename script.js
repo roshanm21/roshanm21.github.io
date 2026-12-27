@@ -32,7 +32,7 @@ contactDialog.addEventListener("click", (event) => {
   if (event.target === contactDialog) contactDialog.close();
 });
 
-githubLink.addEventListener("click", (event) => event.preventDefault());
+// githubLink.addEventListener("click", (event) => event.preventDefault());
 
 // PROJECT LINK CONFIGURATION:
 // Set data-project-url on each <article> above. data-project-type controls the dialog label.
