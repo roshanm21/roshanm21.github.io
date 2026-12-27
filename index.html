@@ -3,8 +3,55 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Personal creative portfolio for Roshan Mishra." />
-    <title>Roshan Mishra | App Developer</title>
+    <meta name="robots" content="index, follow" />
+
+    <title>Roshan Mishra — App, Game & IoT Developer</title>
+    <meta name="description" content="Roshan Mishra — first-year B.Tech CSE (IoT) student building apps, games and IoT systems with Flutter, C++ and ESP32. Based in India." />
+    <meta name="keywords" content="Roshan Mishra, Flutter developer, C++ developer, IoT developer, ESP32, Raylib, portfolio, India, SOA University, ITER" />
+    <meta name="author" content="Roshan Mishra" />
+    <link rel="canonical" href="https://roshx.me/" />
+
+    <!-- PLACEHOLDER: add favicon.ico to the root. Generate one at https://favicon.io -->
+    <link rel="icon" href="./favicon.ico" type="image/x-icon" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Roshan Mishra — App, Game & IoT Developer" />
+    <meta property="og:description" content="Apps, games and IoT systems built with Flutter, C++ and ESP32." />
+    <!-- PLACEHOLDER: create img/preview.webp (1200×630px) with your name + tagline -->
+    <meta property="og:image" content="https://roshx.me/img/preview.webp" />
+    <meta property="og:url" content="https://roshx.me/" />
+    <meta property="og:site_name" content="ROSHx" />
+
+    <!-- Twitter card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Roshan Mishra — App, Game & IoT Developer" />
+    <meta name="twitter:description" content="Apps, games and IoT systems built with Flutter, C++ and ESP32." />
+    <meta name="twitter:image" content="https://roshx.me/img/preview.webp" />
+
+    <!-- Structured data: Person schema helps Google show your profile in the knowledge panel -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Roshan Mishra",
+      "url": "https://roshx.me/",
+      "image": "https://roshx.me/img/preview.webp",
+      "jobTitle": "App, Game & IoT Developer",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "ITER, SOA University"
+      },
+      "sameAs": [
+        "https://github.com/roshanm21",
+        "https://leetcode.com/u/roshanmishra21/",
+        "https://www.hackerrank.com/profile/roshanm01",
+        "https://codeforces.com/profile/the-rosh",
+        "https://www.instagram.com/roshx.me"
+      ]
+    }
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@700;800&display=swap" rel="stylesheet" />
@@ -21,11 +68,11 @@
         <a class="nav-button nav-about" href="#about">About</a>
         <button class="nav-button nav-contact contact-button" type="button" data-open-contact>Contact</button>
       </nav>
-    </header> 
+    </header>
 
     <main>
       <section class="hero" aria-labelledby="hero-title">
-        <p class="eyebrow">Systems & Application Developer | Embedded & IoT Developer </p>
+        <p class="eyebrow">Systems & Application Developer | Embedded & IoT Developer</p>
         <h1 id="hero-title">Roshan Mishra</h1>
         <div class="hero-footer">
           <p>I build apps, embedded systems, and tools that solve real problems — not tutorial clones.</p>
@@ -38,115 +85,93 @@
 
       <section class="work" id="work" aria-labelledby="work-title">
         <div class="section-heading">
-          <p class="eyebrow">projects</p>
+          <p class="eyebrow">selected work</p>
           <h2 id="work-title">2025—26</h2>
         </div>
 
         <div class="project-grid">
-          <!-- PROJECT TYPE: website. Add th -->
-          <article class="project project-featured"
-           tabindex="0" role="button"
-            data-project-type="repo"
-             data-project-url="https://github.com/roshanm21/Tokri">
-            <div class="project-art"
-             aria-hidden="true"
-              data-bg="./img/Tokri.webp" >
-              <!-- <span class="shape shape-one"></span>
-              <span class="shape shape-two"></span> -->
+          <a class="project project-featured" href="https://github.com/roshanm21/Tokri" target="_blank" rel="noreferrer">
+            <div class="project-art">
+              <img src="./img/Tokri.webp" alt="Tokri — Flutter shopping list and budget app" loading="lazy" />
             </div>
             <div class="project-meta">
               <h3>Tokri App</h3>
               <p>A shopping list app with budget management and price comparison, built with Flutter.</p>
               <span>01</span>
             </div>
-          </article>
+          </a>
 
-          <!-- PROJECT TYPE: repo. -->
-          <article class="project" tabindex="0" role="button" data-project-type="website" data-project-url="https://roshx.me/SuperBoard/">
-            <div class="project-art" aria-hidden="true" data-bg="./img/whiteboard.webp">
-              <!-- <div class="type-stack">M<br />O<br />D</div> -->
+          <a class="project" href="https://roshx.me/SuperBoard/" target="_blank" rel="noreferrer">
+            <div class="project-art">
+              <img src="./img/whiteboard.webp" alt="Super Board — collaborative free-canvas whiteboard" loading="lazy" />
             </div>
             <div class="project-meta">
               <h3>Super Board</h3>
               <p>A collaborative free-canvas whiteboard where you can scribble, draw, and work together.</p>
               <span>02</span>
             </div>
-          </article>
+          </a>
 
-          <!-- PROJECT TYPE: website. -->
-          <article class="project" tabindex="0" role="button" data-project-type="repo" data-project-url="https://github.com/roshanm21/Lecture-Sync-App">
-            <div class="project-art" aria-hidden="true" data-bg="./img/lectureSync.webp">
-              <!-- <div class="orbit"></div> -->
+          <a class="project" href="https://github.com/roshanm21/Lecture-Sync-App" target="_blank" rel="noreferrer">
+            <div class="project-art">
+              <img src="./img/lectureSync.webp" alt="Lecture Sync — on-device live lecture transcription for Android" loading="lazy" />
             </div>
             <div class="project-meta">
               <h3>Lecture Sync</h3>
-              <p>Live lecture transcription for a whole class, running on-device by default on ordinary Android phones.
-              </p>
+              <p>Live lecture transcription for a whole class, running on-device by default on ordinary Android phones.</p>
               <span>03</span>
             </div>
-          </article>
+          </a>
 
-          <!-- PROJECT TYPE: repo. -->
-          <article class="project" tabindex="0" role="button" data-project-type="repo" data-project-url="https://github.com/roshanm21/falling-star">
-            <div class="project-art" aria-hidden="true" data-bg="./img/fallingstars.webp">
-              <!-- <div class="grid-mark"></div> -->
+          <a class="project" href="https://github.com/roshanm21/falling-star" target="_blank" rel="noreferrer">
+            <div class="project-art">
+              <img src="./img/fallingstars.webp" alt="Falling Stars — 2D space-shooter game in C++ and Raylib" loading="lazy" />
             </div>
             <div class="project-meta">
               <h3>Falling Stars</h3>
               <p>A 2D space-shooter game where you shoot falling stars for points, built with C++ and Raylib.</p>
               <span>04</span>
             </div>
-          </article>
-
-          <article class="project" tabindex="0" role="button" data-project-type="repo" data-project-url="https://github.com/roshanm21/MoistureX">
-            <div class="project-art" aria-hidden="true" data-bg="./img/Moisturex.png">
-              <!-- <div class="signal-mark"></div> -->
-            </div>
-            <div class="project-meta">
-              <h3>MoistureX</h3>
-              <p>An IoT-based smart irrigation system for optimizing pump schedules, monitoring field conditions, and tracking water and electricity usage in Odisha's Lift Irrigation Schemes.</p>
-              <span>05</span>
-            </div>
-          </article>
+          </a>
         </div>
 
-        <a class="github-link" href="https://github.com/roshanm21" data-github-link >
-          <span>See more work on GitHub</span>
-          <b aria-hidden="true">↗</b>
+        <a class="github-link" href="./projects.html">
+          <span>See all projects</span>
+          <b aria-hidden="true">→</b>
         </a>
       </section>
 
       <section class="about" id="about">
         <p class="eyebrow">About</p>
         <p class="about-copy">
-            I'm Roshan, a first-year B.Tech CSE (IoT) student at ITER, SOA University.
-            <br>
-            <br>
-            I work mostly with Flutter, C++, ESP32 hardware and learning 2D Game development. I've built a shopping list with budget manager, soil moisture monitoring system, 
-            a live lecture transcriber, and a handful of web experiments —  all because I wanted them to exist.
+          I'm Roshan, a first-year B.Tech CSE (IoT) student at ITER, SOA University.
+          <br><br>
+          I work mostly with Flutter, C++ and ESP32 hardware, and I'm learning 2D game development. I've built a shopping list with budget manager, a soil moisture monitoring system, a live lecture transcriber, and a handful of web experiments — all because I wanted them to exist.
         </p>
         <p class="extendabout">
-When I'm not coding, I'm grinding competitive programming on HackerRank (5-star C++) and LeetCode, or tinkering with electronics. 
-I'm looking for internships where I can write real code and learn from people who ship.
+          When I'm not coding, I'm grinding competitive programming on HackerRank (5-star C++) and LeetCode, or tinkering with electronics. I'm looking for internships where I can write real code and learn from people who ship.
         </p>
-        
 
-            <div id="skilltab">
-                <a href="https://leetcode.com/u/roshanmishra21/ " style="background-color:rgb(255, 188, 63);">
-                    <p>Leetcode</p>
-                </a>
-                <a href="https://www.hackerrank.com/profile/roshanm01 " style="background-color:rgb(134, 255, 134);">
-                    <p>HackerRank</p>
-                </a>
-                <a href="https://codeforces.com/profile/the-rosh " style="background-color:rgb(246, 246, 127);">
-                    <p>Codeforce</p>
-                </a>
-                <a href="https://github.com/roshanm21 " style="background-color:rgb(107, 107, 107); color: white;">
-                    <p>Github</p>
-                </a>
-                <a href="https://mail.google.com/mail/?extsrc=mailto&url=mailto%3Ahuman%40roshx.me%3Fsubject " style="background-color:rgb(115, 115, 255); color: white;">
-                    <p>Mail</p>
-                </a>
+        <div id="skilltab">
+          <a href="https://leetcode.com/u/roshanmishra21/" target="_blank" rel="noreferrer" style="background-color:rgb(255, 188, 63);">
+            <p>Leetcode</p>
+          </a>
+          <a href="https://www.hackerrank.com/profile/roshanm01" target="_blank" rel="noreferrer" style="background-color:rgb(134, 255, 134);">
+            <p>HackerRank</p>
+          </a>
+          <a href="https://codeforces.com/profile/the-rosh" target="_blank" rel="noreferrer" style="background-color:rgb(246, 246, 127);">
+            <p>Codeforces</p>
+          </a>
+          <a href="https://github.com/roshanm21" target="_blank" rel="noreferrer" style="background-color:rgb(107, 107, 107); color: white;">
+            <p>Github</p>
+          </a>
+          <!-- PLACEHOLDER: replace roshanmishra21 with your LinkedIn URL path -->
+          <a href="https://www.linkedin.com/in/roshanmishra21" target="_blank" rel="noreferrer" style="background-color:rgb(10, 102, 194); color: white;">
+            <p>LinkedIn</p>
+          </a>
+          <a href="mailto:human@roshx.me" style="background-color:rgb(115, 115, 255); color: white;">
+            <p>Mail</p>
+          </a>
         </div>
       </section>
     </main>
@@ -161,24 +186,14 @@ I'm looking for internships where I can write real code and learn from people wh
         <p class="eyebrow">Get in touch</p>
         <button class="contact-close" type="button" aria-label="Close contact panel">×</button>
       </div>
-      <h2 id="contact-title">Let’s talk.</h2>
+      <h2 id="contact-title">Let's talk.</h2>
       <div class="contact-links">
         <a href="mailto:human@roshx.me"><span>Email</span><b>human@roshx.me ↗</b></a>
-        <a href="https://www.instagram.com/roshx.me" target="_blank" rel="noreferrer"><span>Instagram</span><b>Instagram ↗</b></a>
-        <a href="https://discord.com/users/1519941964852760607" target="_blank" rel="noreferrer"><span>Discord</span><b>Discord ↗</b></a>
+        <a href="https://www.linkedin.com/in/roshanmishra21" target="_blank" rel="noreferrer"><span>LinkedIn</span><b>@roshanmishra21 ↗</b></a>
+        <a href="https://github.com/roshanm21" target="_blank" rel="noreferrer"><span>GitHub</span><b>@roshanm21 ↗</b></a>
+        <a href="https://www.instagram.com/roshx.me" target="_blank" rel="noreferrer"><span>Instagram</span><b>@roshx.me ↗</b></a>
+        <a href="https://discord.com/users/1519941964852760607" target="_blank" rel="noreferrer"><span>Discord</span><b>rarx. ↗</b></a>
       </div>
-    </dialog>
-
-    <dialog class="project-dialog" aria-labelledby="project-dialog-title">
-      <div class="contact-dialog-header">
-        <p class="eyebrow project-dialog-type">Project</p>
-        <button class="project-dialog-close" type="button" aria-label="Close project panel">×</button>
-      </div>
-      <h2 id="project-dialog-title">View project</h2>
-      <a class="project-dialog-link" href="#" target="_blank" rel="noreferrer">
-        <span>Open project</span>
-        <b aria-hidden="true">↗</b>
-      </a>
     </dialog>
 
     <script src="script.js"></script>
