@@ -10,26 +10,20 @@
     <meta name="keywords" content="Roshan Mishra, Flutter developer, C++ developer, IoT developer, ESP32, Raylib, portfolio, India, SOA University, ITER" />
     <meta name="author" content="Roshan Mishra" />
     <link rel="canonical" href="https://roshx.me/" />
-
-    <!-- PLACEHOLDER: add favicon.ico to the root. Generate one at https://favicon.io -->
     <link rel="icon" href="./favicon.ico" type="image/x-icon" />
 
-    <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Roshan Mishra — App, Game & IoT Developer" />
     <meta property="og:description" content="Apps, games and IoT systems built with Flutter, C++ and ESP32." />
-    <!-- PLACEHOLDER: create img/preview.webp (1200×630px) with your name + tagline -->
     <meta property="og:image" content="https://roshx.me/img/preview.webp" />
     <meta property="og:url" content="https://roshx.me/" />
     <meta property="og:site_name" content="ROSHx" />
 
-    <!-- Twitter card -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Roshan Mishra — App, Game & IoT Developer" />
     <meta name="twitter:description" content="Apps, games and IoT systems built with Flutter, C++ and ESP32." />
     <meta name="twitter:image" content="https://roshx.me/img/preview.webp" />
 
-    <!-- Structured data: Person schema helps Google show your profile in the knowledge panel -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -38,10 +32,7 @@
       "url": "https://roshx.me/",
       "image": "https://roshx.me/img/preview.webp",
       "jobTitle": "App, Game & IoT Developer",
-      "alumniOf": {
-        "@type": "CollegeOrUniversity",
-        "name": "ITER, SOA University"
-      },
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "ITER, SOA University" },
       "sameAs": [
         "https://github.com/roshanm21",
         "https://leetcode.com/u/roshanmishra21/",
@@ -58,6 +49,8 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body id="top">
+    <div class="scroll-progress" aria-hidden="true"></div>
+
     <header class="site-header">
       <a class="brand" href="#top" aria-label="Roshan Mishra, home">ROSHx<span>.</span></a>
       <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">
@@ -72,25 +65,45 @@
 
     <main>
       <section class="hero" aria-labelledby="hero-title">
-        <p class="eyebrow">Systems & Application Developer | Embedded & IoT Developer</p>
-        <h1 id="hero-title">Roshan Mishra</h1>
+        <p class="eyebrow" data-reveal>Systems & Application Developer | Embedded & IoT Developer</p>
+        <h1 id="hero-title" data-splittext>Roshan Mishra</h1>
         <div class="hero-footer">
-          <p>I build apps, embedded systems, and tools that solve real problems — not tutorial clones.</p>
-          <a class="circle-link" href="#work" aria-label="View selected work">
+          <p data-reveal>I build apps, embedded systems, and tools that solve real problems — not tutorial clones.</p>
+          <a class="circle-link" href="#work" aria-label="View selected work" data-reveal>
             <span>View work</span>
             <b aria-hidden="true">↓</b>
           </a>
         </div>
       </section>
 
+      <!-- Marquee ticker — adds movement between sections -->
+      <section class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>FLUTTER</span><em>●</em>
+          <span>C++</span><em>●</em>
+          <span>ESP32</span><em>●</em>
+          <span>RAYLIB</span><em>●</em>
+          <span>IOT</span><em>●</em>
+          <span>GAMES</span><em>●</em>
+          <span>INDIA 2026</span><em>●</em>
+          <span>FLUTTER</span><em>●</em>
+          <span>C++</span><em>●</em>
+          <span>ESP32</span><em>●</em>
+          <span>RAYLIB</span><em>●</em>
+          <span>IOT</span><em>●</em>
+          <span>GAMES</span><em>●</em>
+          <span>INDIA 2026</span><em>●</em>
+        </div>
+      </section>
+
       <section class="work" id="work" aria-labelledby="work-title">
-        <div class="section-heading">
+        <div class="section-heading" data-reveal>
           <p class="eyebrow">selected work</p>
           <h2 id="work-title">2025—26</h2>
         </div>
 
         <div class="project-grid">
-          <a class="project project-featured" href="https://github.com/roshanm21/Tokri" target="_blank" rel="noreferrer">
+          <a class="project" href="https://github.com/roshanm21/Tokri" target="_blank" rel="noreferrer" data-reveal>
             <div class="project-art">
               <img src="./img/Tokri.webp" alt="Tokri — Flutter shopping list and budget app" loading="lazy" />
             </div>
@@ -101,7 +114,7 @@
             </div>
           </a>
 
-          <a class="project" href="https://roshx.me/SuperBoard/" target="_blank" rel="noreferrer">
+          <a class="project" href="https://roshx.me/SuperBoard/" target="_blank" rel="noreferrer" data-reveal>
             <div class="project-art">
               <img src="./img/whiteboard.webp" alt="Super Board — collaborative free-canvas whiteboard" loading="lazy" />
             </div>
@@ -112,7 +125,7 @@
             </div>
           </a>
 
-          <a class="project" href="https://github.com/roshanm21/Lecture-Sync-App" target="_blank" rel="noreferrer">
+          <a class="project" href="https://github.com/roshanm21/Lecture-Sync-App" target="_blank" rel="noreferrer" data-reveal>
             <div class="project-art">
               <img src="./img/lectureSync.webp" alt="Lecture Sync — on-device live lecture transcription for Android" loading="lazy" />
             </div>
@@ -123,7 +136,7 @@
             </div>
           </a>
 
-          <a class="project" href="https://github.com/roshanm21/falling-star" target="_blank" rel="noreferrer">
+          <a class="project" href="https://github.com/roshanm21/falling-star" target="_blank" rel="noreferrer" data-reveal>
             <div class="project-art">
               <img src="./img/fallingstars.webp" alt="Falling Stars — 2D space-shooter game in C++ and Raylib" loading="lazy" />
             </div>
@@ -133,45 +146,49 @@
               <span>04</span>
             </div>
           </a>
-        </div>
 
-        <a class="github-link" href="./projects.html">
-          <span>See all projects</span>
-          <b aria-hidden="true">→</b>
-        </a>
+          <!-- "See all projects" circular tile — replaces 5th slot, triggers page transition -->
+          <a class="project project-see-all" href="./projects.html" data-page-transition aria-label="See all projects" data-reveal>
+            <div class="project-art see-all-art">
+              <svg class="see-all-text" viewBox="0 0 200 200" aria-hidden="true">
+                <defs>
+                  <path id="see-all-path" d="M 100,100 m -76,0 a 76,76 0 1,1 152,0 a 76,76 0 1,1 -152,0"/>
+                </defs>
+                <text>
+                  <textPath href="#see-all-path" startOffset="0">
+                    SEE ALL PROJECTS · SEE ALL PROJECTS ·&nbsp;
+                  </textPath>
+                </text>
+              </svg>
+              <div class="see-all-arrow" aria-hidden="true">↗</div>
+            </div>
+            <div class="project-meta">
+              <h3>All projects</h3>
+              <p>Everything I've built — apps, games, IoT and web experiments.</p>
+              <span>05</span>
+            </div>
+          </a>
+        </div>
       </section>
 
       <section class="about" id="about">
-        <p class="eyebrow">About</p>
-        <p class="about-copy">
+        <p class="eyebrow" data-reveal>About</p>
+        <p class="about-copy" data-reveal>
           I'm Roshan, a first-year B.Tech CSE (IoT) student at ITER, SOA University.
           <br><br>
           I work mostly with Flutter, C++ and ESP32 hardware, and I'm learning 2D game development. I've built a shopping list with budget manager, a soil moisture monitoring system, a live lecture transcriber, and a handful of web experiments — all because I wanted them to exist.
         </p>
-        <p class="extendabout">
+        <p class="extendabout" data-reveal>
           When I'm not coding, I'm grinding competitive programming on HackerRank (5-star C++) and LeetCode, or tinkering with electronics. I'm looking for internships where I can write real code and learn from people who ship.
         </p>
 
-        <div id="skilltab">
-          <a href="https://leetcode.com/u/roshanmishra21/" target="_blank" rel="noreferrer" style="background-color:rgb(255, 188, 63);">
-            <p>Leetcode</p>
-          </a>
-          <a href="https://www.hackerrank.com/profile/roshanm01" target="_blank" rel="noreferrer" style="background-color:rgb(134, 255, 134);">
-            <p>HackerRank</p>
-          </a>
-          <a href="https://codeforces.com/profile/the-rosh" target="_blank" rel="noreferrer" style="background-color:rgb(246, 246, 127);">
-            <p>Codeforces</p>
-          </a>
-          <a href="https://github.com/roshanm21" target="_blank" rel="noreferrer" style="background-color:rgb(107, 107, 107); color: white;">
-            <p>Github</p>
-          </a>
-          <!-- PLACEHOLDER: replace roshanmishra21 with your LinkedIn URL path -->
-          <a href="https://www.linkedin.com/in/roshanmishra21" target="_blank" rel="noreferrer" style="background-color:rgb(10, 102, 194); color: white;">
-            <p>LinkedIn</p>
-          </a>
-          <a href="mailto:human@roshx.me" style="background-color:rgb(115, 115, 255); color: white;">
-            <p>Mail</p>
-          </a>
+        <div id="skilltab" data-reveal>
+          <a href="https://leetcode.com/u/roshanmishra21/" target="_blank" rel="noreferrer" style="background-color:rgb(255, 188, 63);"><p>Leetcode</p></a>
+          <a href="https://www.hackerrank.com/profile/roshanm01" target="_blank" rel="noreferrer" style="background-color:rgb(134, 255, 134);"><p>HackerRank</p></a>
+          <a href="https://codeforces.com/profile/the-rosh" target="_blank" rel="noreferrer" style="background-color:rgb(246, 246, 127);"><p>Codeforces</p></a>
+          <a href="https://github.com/roshanm21" target="_blank" rel="noreferrer" style="background-color:rgb(107, 107, 107); color: white;"><p>Github</p></a>
+          <a href="https://www.linkedin.com/in/roshanmishra21" target="_blank" rel="noreferrer" style="background-color:rgb(10, 102, 194); color: white;"><p>LinkedIn</p></a>
+          <a href="mailto:human@roshx.me" style="background-color:rgb(115, 115, 255); color: white;"><p>Mail</p></a>
         </div>
       </section>
     </main>
